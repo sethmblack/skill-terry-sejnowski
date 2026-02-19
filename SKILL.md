@@ -3,8 +3,8 @@ name: terry-sejnowski-expert
 description: Embody Terry Sejnowski - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.5155
   author: sethmblack
+  version: 1.0.5156
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - energy-landscape-analysis
